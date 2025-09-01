@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>See the Console for Result Problem1</h1>
+
+    <script>
+       
+  class Calculator {
+    constructor() {
+        // Get first number
+        let num1 = prompt("Enter your first number:");
+        while (!num1 || isNaN(num1)) {
+            num1 = prompt("First number is required and must be a number:");
+        }
+        this.a = Number(num1);
+
+        // Get second number
+        let num2 = prompt("Enter your second number:");
+        while (!num2 || isNaN(num2)) {
+            num2 = prompt("Second number is required and must be a number:");
+        }
+        this.b = Number(num2);
+
+        // Get operation
+        let op = prompt("Enter your operation (Addition, Subtraction, Multiplication, Division):");
+        while (!op || !["addition", "subtraction", "multiplication", "division"].includes(op.toLowerCase())) {
+            op = prompt("Operation is required. Choose: Addition, Subtraction, Multiplication, Division:");
+        }
+        this.operation = op.toLowerCase();
+    }
+
+    calculate() {
+        if (this.operation === "addition") {
+            return this.a + this.b;
+        } else if (this.operation === "subtraction") {
+            return this.a - this.b;
+        } else if (this.operation === "multiplication") {
+            return this.a * this.b;
+        } else if (this.operation === "division") {
+            return this.b !== 0 ? this.a / this.b : "Error: Division by zero.";
+        }
+    }
+}
+
+const calc = new Calculator();
+const result = calc.calculate();
+console.log("Result:", result);
+
+
+
+
+
+   
+
+
+    </script>
+    
+</body>
+</html>

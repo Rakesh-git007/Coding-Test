@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+     <h1>See the Console for Result</h1>
+
+     <script>
+        const checkingnum =()=>{
+            const a=Number(prompt("Enter your Number"))
+           const  result=[]
+           let term;
+          
+              if(a %2 === 0){
+                return term= a-1
+              }
+              else{
+                return term=a;
+              }
+            for(let i=1;i<=term;i++){
+                 result.push(2 * i - 1)
+            }
+
+            return result.join("")
+        }
+        console.log( checkingnum ());
+        
+     </script>
+    
+</body>
+</html>
